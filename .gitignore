@@ -1,0 +1,12 @@
+# Child repos — tracked separately
+pairly-backend/
+pairly-web/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
