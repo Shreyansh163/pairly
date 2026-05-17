@@ -4,7 +4,9 @@ A swipe-based matchmaking platform — discover people, send connection requests
 
 **Live demo:** http://65.0.104.105/login
 
-> Demo credentials: `<FILL IN — optional test account email/password>`
+> Demo credentials:
+> Email: `sachin@gmail.com`
+> Password: `Sachin@123`
 
 **Source code:**
 - Frontend → [`pairly-web`](https://github.com/Shreyansh163/pairly-web)
